@@ -1,0 +1,17 @@
+{
+  "name": "pdf-to-kindle-local",
+  "owner": {
+    "name": "Arunkumar"
+  },
+  "plugins": [
+    {
+      "name": "pdf-to-kindle",
+      "source": "./",
+      "description": "PDF -> fixed-layout EPUB 3 for Kindle Previewer / KDP",
+      "author": {
+        "name": "Arunkumar"
+      }
+    }
+  ],
+  "description": "Local marketplace for the pdf-to-kindle plugin"
+}

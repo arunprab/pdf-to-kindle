@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf2kindle"
+version = "0.1.0"
+description = "Convert a PDF into a Kindle/KDP-friendly fixed-layout EPUB 3"
+readme = "README.md"
+authors = [{ name = "Arunkumar" }]
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["pypdf>=4.0", "Pillow>=9.0"]
+
+[project.scripts]
+pdf2kindle = "pdf2kindle.cli:main"
+
+[tool.setuptools]
+packages = ["pdf2kindle"]
+
+[tool.setuptools.package-data]
+pdf2kindle = ["fonts/*"]

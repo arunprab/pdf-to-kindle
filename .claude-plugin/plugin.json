@@ -1,0 +1,17 @@
+{
+  "name": "pdf-to-kindle",
+  "version": "0.1.0",
+  "description": "Convert a PDF into a Kindle/KDP-friendly fixed-layout EPUB 3 (real text, real images, embedded fonts, TOC, rasterised fallback for pages it cannot rebuild).",
+  "keywords": [
+    "kindle",
+    "kdp",
+    "epub",
+    "pdf",
+    "fixed-layout",
+    "publishing"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Arunkumar"
+  }
+}
